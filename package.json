@@ -35,12 +35,12 @@
 	},
   "overrides": {
     "@istanbuljs/load-nyc-config": {
-      "js-yaml": "^4.1.1"
+      "js-yaml": "^4.3.3"
     },
     "glob": "^14.0.6",
     "test-exclude": {
       ".": "^7.0.2",
-      "minimatch": "^11.0.8"
+      "minimatch": "^11.0.25"
     }
   },
   "files": [
